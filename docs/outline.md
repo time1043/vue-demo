@@ -89,25 +89,80 @@ import type { Ref } from 'vue'
 
 00:07:30
 
+- https://router.vuejs.org/guide/
+
+```vue
+// vue router link vs a tag // with reloading the page (chrome devtool network
+card)
+<a href="https://www.google.com">Go to Google</a>
+
+// Single page application experience // This allows Vue Router to change the
+URL without reloading the page // registered globally:
+https://vuejs.org/guide/components/registration.html#global-registration
+<RouterLink to="/about">About Us</RouterLink>
+```
+
 ## 2.3 Lazy Load Routes with Vite’s Dynamic Imports in Vue Router
 
 00:02:17
+
+```ts
+import HomeView from '@/pages/home.vue'
+import { createRouter, createWebHistory } from 'vue-router'
+
+const router = createRouter({
+  history: createWebHistory(import.meta.env.BASE_URL),
+  routes: [
+    {
+      path: '/',
+      name: 'home',
+      component: HomeView, // 1️⃣
+    },
+    {
+      path: '/about',
+      name: 'about',
+      // route level code-splitting
+      // this generates a separate chunk (About.[hash].js) for this route
+      // which is lazy-loaded when the route is visited.
+      component: () => import('../pages/about.vue'), // 2️⃣
+    },
+  ],
+})
+
+export default router
+```
 
 ## 2.4 Create Dynamic Routes with Wildcards in Vue Router
 
 00:04:18
 
+- https://router.vuejs.org/guide/essentials/dynamic-matching.html#Reacting-to-Params-Changes
+
 ## 2.5 Catch All Undefined Routes and Create 404 Not Found Page in Vue Router
 
 00:05:08
+
+- https://router.vuejs.org/guide/essentials/dynamic-matching.html#Catch-all-404-Not-found-Route
 
 ## 2.6 Set Up Auto Routes in Vue Router with TypeScript Support
 
 00:05:57
 
+- https://nuxt.com/docs/4.x/directory-structure/app/pages#dynamic-routes
+- https://www.npmjs.com/package/vite-plugin-pages
+- https://github.com/posva/unplugin-vue-router archived 🙅
+- https://somuchthings.tistory.com/382
+- https://uvr.esm.is/introduction
+- https://uvr.esm.is/guide/typescript#automatically-typed-useroute
+- https://uvr.esm.is/guide/extending-routes#sfc-route-custom-block 🎉
+- https://router.vuejs.org/file-based-routing/ ✅
+
 ## 2.7 Refactor Vue.js Codebase for File-Based Routing
 
 00:05:39
+
+- https://router.vuejs.org/file-based-routing/file-based-routing.html#Dynamic-Routes
+- https://router.vuejs.org/file-based-routing/file-based-routing.html#Catch-all-404-Not-found-route
 
 # 3. Bootstrap the App Backend with Supabase
 
