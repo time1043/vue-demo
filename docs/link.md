@@ -1,0 +1,6 @@
+- The Vue.js Master Class 2024 Edition - vueschool.io
+- https://vueschool.io/the-vuejs-3-master-class
+- https://vueschool.io/courses/the-vuejs-3-master-class ✅
+- https://github.com/vueschool/vuejs-masterclass-2024-edition
+- https://www.bilibili.com/video/BV1XVrsYvECm
+- https://www.bilibili.com/video/BV15xrWYBEoS/
