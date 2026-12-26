@@ -6,17 +6,60 @@
 
 00:02:59
 
+- Vue.js Master Class 2024 Edition
+- The most comprehensive and in-depth course
+- A feature-rich Product Management App
+
+1. Composition API
+2. Typescript
+
+```vue
+<script setup lang="ts">
+import { ref, reactive, computed, onMounted } from 'vue'
+import type { Ref } from 'vue'
+</script>
+```
+
+- EX - For Developers
+
+1. Automated Routing
+2. Auto Imports
+3. Vue Dev Tools
+4. Linting
+5. Auto Formatting
+
+- UX - For User
+
+1. CRUD Operations
+2. Solid Auth Systems
+3. Formkit Forms
+4. Supabase Integration
+5. Dynamic Interactions
+6. Data Visualization
+7. Analytics (GA4, GTM, Sentry)
+
 ## 1.2 Learning Environment Intro
 
 00:03:15
+
+- Subtitle script
+- Commenting section
 
 ## 1.3 Prerequisites and Initial Environment
 
 00:05:21
 
+- Terminal
+- NodeJS NVM
+- Chrome Vue Devtool
+- VSCode
+
 ## 1.4 Scaffolding a Lightning-Fast Vue.js 3 App with Vite
 
 00:03:31
+
+- https://vuejs.org/guide/quick-start.html
+- https://github.com/vuejs/create-vue
 
 ## 1.5 Powering Up VS Code P1: Vue.js 3 Official Extension
 
