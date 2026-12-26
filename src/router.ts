@@ -1,4 +1,4 @@
-import HomeView from '@/views/HomeView.vue'
+import HomeView from '@/pages/index.vue'
 import { createRouter, createWebHistory } from 'vue-router'
 
 const router = createRouter({
@@ -15,7 +15,7 @@ const router = createRouter({
       // route level code-splitting
       // this generates a separate chunk (About.[hash].js) for this route
       // which is lazy-loaded when the route is visited.
-      component: () => import('@/views/AboutView.vue'),
+      component: () => import('@/pages/about.vue'),
     },
   ],
 })
