@@ -172,9 +172,13 @@ export default router
 
 00:02:36
 
+- https://supabase.com/
+
 ## 3.2 Integrate Supabase and Connect with Vue.js
 
 00:06:05
+
+- https://supabase.com/docs/reference/javascript/installing
 
 ## 3.3 Secure Secret App Data with Vite Environment Variables
 
@@ -188,17 +192,43 @@ export default router
 
 00:05:42
 
+```sql
+DROP TYPE IF EXISTS current_status;
+
+DROP TABLE IF EXISTS projects;
+
+CREATE TYPE current_status AS ENUM ('in-progress', 'completed');
+
+CREATE TABLE projects (
+    id BIGINT PRIMARY KEY GENERATED ALWAYS AS IDENTITY NOT NULL,
+    created_at TIMESTAMPTZ DEFAULT NOW() NOT NULL,
+    name TEXT NOT NULL,
+    slug TEXT UNIQUE NOT NULL,
+    status current_status DEFAULT 'in-progress' NOT NULL,
+    collaborators TEXT ARRAY DEFAULT ARRAY[]::VARCHAR[] NOT NULL
+);
+
+INSERT INTO projects (name, slug) VALUES ('Project 1', 'project-1');
+```
+
 ## 3.6 Use Supabase CLI in Vue.js and Connect to the Remote Project
 
 00:05:07
+
+- https://supabase.com/docs/guides/local-development?queryGroups=package-manager&package-manager=pnpm
+- https://supabase.com/docs/reference/cli/supabase-init
 
 ## 3.7 Create Supabase Database Migration Files in Vue.js
 
 00:04:41
 
+- https://supabase.com/docs/reference/cli/supabase-migration
+
 ## 3.8 Getting Started with Fakerjs
 
 00:04:57
+
+- https://fakerjs.dev/
 
 ## 3.9 Set Up Supabase JavaScript Client in Node Environment
 
