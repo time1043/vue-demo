@@ -3,6 +3,7 @@
     <nav>
       <RouterLink to="/">Home</RouterLink>
       <RouterLink to="/projects">Projects</RouterLink>
+      <RouterLink :to="{ name: '/projects/[id]', params: { id: 43 } }">Project 43</RouterLink>
     </nav>
   </header>
 

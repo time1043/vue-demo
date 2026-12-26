@@ -40,18 +40,18 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/projects': RouteRecordInfo<
-      '/projects',
+    '/projects/': RouteRecordInfo<
+      '/projects/',
       '/projects',
       Record<never, never>,
       Record<never, never>,
       | never
     >,
-    '/single-project': RouteRecordInfo<
-      '/single-project',
-      '/single-project',
-      Record<never, never>,
-      Record<never, never>,
+    '/projects/[id]': RouteRecordInfo<
+      '/projects/[id]',
+      '/projects/:id',
+      { id: ParamValue<true> },
+      { id: ParamValue<false> },
       | never
     >,
   }
@@ -75,21 +75,21 @@ declare module 'vue-router/auto-routes' {
       pathParamNames:
         | never
     }
-    'src/pages/projects.vue': {
+    'src/pages/projects/index.vue': {
       routes:
-        | '/projects'
+        | '/projects/'
       views:
         | never
       pathParamNames:
         | never
     }
-    'src/pages/single-project.vue': {
+    'src/pages/projects/[id].vue': {
       routes:
-        | '/single-project'
+        | '/projects/[id]'
       views:
         | never
       pathParamNames:
-        | never
+        | 'id'
     }
   }
 
