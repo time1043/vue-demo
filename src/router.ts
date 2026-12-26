@@ -10,12 +10,14 @@ const router = createRouter({
       component: HomeView,
     },
     {
-      path: '/about',
-      name: 'about',
-      // route level code-splitting
-      // this generates a separate chunk (About.[hash].js) for this route
-      // which is lazy-loaded when the route is visited.
-      component: () => import('@/pages/about.vue'),
+      path: '/projects',
+      name: 'projects',
+      component: () => import('@/pages/projects.vue'),
+    },
+    {
+      path: '/projects/:id',
+      name: 'single-project',
+      component: () => import('@/pages/single-project.vue'),
     },
   ],
 })
