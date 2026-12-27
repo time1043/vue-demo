@@ -6,6 +6,7 @@
     // Extra safety for array and object lookups, but may have false positives.
     "noUncheckedIndexedAccess": true,
 
+    // Config alias path
     // Path mapping for cleaner imports.
     "paths": {
       "@/*": ["./src/*"]

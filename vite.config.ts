@@ -10,6 +10,7 @@ export default defineConfig({
     vue(),
     vueDevTools(),
   ],
+  // Config alias path
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
